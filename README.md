@@ -63,3 +63,9 @@ B안의 월간 전환율은 더 낮고 연간 전환율은 더 높았다. 사용
 
 - [상세 분석 · 지표 정의 · 한계](docs/analysis.md)
 - [근거 자료와 공개 범위](docs/sources.md)
+
+### 코드와 실행 결과
+
+가상 실험의 구독 건수로 양측 비율 검정을 다시 실행하고 취소 증가 시나리오를 계산합니다.
+
+[실행 방법과 그래프](reproduce/) · [Python](reproduce/run.py) · [출력](reproduce/result.txt)
